@@ -9,6 +9,7 @@ Personal movie picker for Ken's physical disc collection. Phone-first static web
 - `data/movies.json` (catalog), `data/watchlog.json` (watch history), `data/config.json` (weather location).
 - `scripts/import-clz.mjs` — merges CLZ CSV files from `import/`. `scripts/mood-seed.mjs` — hand-written mood tags + title fixes.
 - `scripts/enrich.mjs` — TMDB (poster, summary, IMDb id) + OMDb (IMDb rating). Never guesses a match; flags `needsMatch`.
+- `scripts/cube-picks.mjs` — writes `cube.txt` to the published site: the next 45 days of picks for Ken's holographic desk cube (code kept outside this repo). Uses `js/picker.js`.
 - `.github/workflows/site.yml` — tests, import, enrich, commit, deploy to Pages. Secrets: `TMDB_API_KEY`, `OMDB_API_KEY`.
 
 ## Rules

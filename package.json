@@ -6,7 +6,7 @@
   "scripts": {
     "import": "node scripts/import-clz.mjs",
     "enrich": "node scripts/enrich.mjs",
-    "test": "node --test tests/picker.test.mjs tests/robots.test.mjs",
+    "test": "node --test tests/picker.test.mjs tests/robots.test.mjs tests/cube.test.mjs",
     "test:app": "node tests/app.e2e.mjs",
     "serve": "node tests/serve.mjs"
   }

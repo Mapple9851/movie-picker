@@ -58,6 +58,8 @@ jobs:
         run: |
           mkdir _site
           cp -r index.html manifest.webmanifest css js data icons _site/
+          # Tonight's movie, for the desk cube. A problem here must never stop the app publishing.
+          node scripts/cube-picks.mjs _site/cube.txt || echo "Cube list skipped."
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
